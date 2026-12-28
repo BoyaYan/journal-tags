@@ -17,7 +17,7 @@ export default defineConfig({
       ...pkg.config,
       author: pkg.author,
       description: pkg.description,
-      homepage: "https://github.com/chen7447/journal-tags",
+      homepage: "https://github.com/BoyaYan/journal-tags",
       buildVersion: pkg.version,
       buildTime: "{{buildTime}}",
     },

@@ -1,15 +1,15 @@
 {
   "addons": {
-    "journaltags@chen7447": {
+    "journaltags@BoyaYan": {
       "updates": [
         {
-          "version": "0.3.1",
-          "update_link": "https://github.com/chen7447/journal-tags/releases/download/v0.3.1/journal-tags.xpi",
-          "update_hash": "sha512:5b9887d05c50147773eec5ecf2dd009c0e0f1268216e6a2db28636db6e17de0b1ed35366109c9e9ff811760188f22651ed3c67ba0a9917a1856d98f84ee16c80",
+          "version": "0.4.0",
+          "update_link": "https://github.com/BoyaYan/journal-tags/releases/download/v0.4.0/journal-tags.xpi",
+          "update_hash": "sha512:20c9c7af6e8319a6c90aed048fc827daac1471d1d47a8c84644ba36725686f1cc02268605dbb0da66b717fdb651bef1fc04963fc2068ce068818dc36e89f054d",
           "applications": {
             "zotero": {
               "strict_min_version": "6.999",
-              "strict_max_version": "10.*"
+              "strict_max_version": "11.*"
             }
           }
         }

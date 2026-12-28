@@ -1,21 +1,21 @@
 {
   "name": "zotero-journal-tags",
   "type": "module",
-  "version": "0.3.1",
+  "version": "0.4.0",
   "description": "EasyScholar journal tags and impact factor columns for Zotero",
   "config": {
     "addonName": "Journal Tags",
-    "addonID": "journaltags@chen7447",
+    "addonID": "journaltags@BoyaYan",
     "addonRef": "journaltags",
     "addonInstance": "JournalTags",
     "prefsPrefix": "extensions.zotero.journaltags"
   },
-  "author": "chen7447",
+  "author": "BoyaYan (forked from chen7447)",
   "license": "MIT",
-  "homepage": "https://github.com/chen7447/journal-tags#readme",
+  "homepage": "https://github.com/BoyaYan/journal-tags#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/chen7447/journal-tags.git"
+    "url": "git+https://github.com/BoyaYan/journal-tags.git"
   },
   "scripts": {
     "start": "zotero-plugin serve",

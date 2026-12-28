@@ -2,11 +2,14 @@
 
 Zotero 条目列表显示 EasyScholar 期刊标签和影响因子。
 
+> 本仓库为 [`chen7447/journal-tags`](https://github.com/chen7447/journal-tags) 的 Zotero 11 适配分支，支持 Zotero 7–11（包括 Zotero 11 的多窗口与多文库标签页）。
+
 ## 安装
 
 1. 关掉 Ethereal Style 的「期刊标签列 / 影响因子列」（两插件会抢同一列）。
-2. 从 [Releases](https://github.com/chen7447/journal-tags/releases) 下载 `journal-tags.xpi`，工具 → 插件 → 安装插件。
-3. 重启 Zotero。
+2. 如之前安装过原版 `chen7447/journal-tags`（插件 ID `journaltags@chen7447`），请先**禁用或卸载原版**。本分支使用新插件 ID `journaltags@BoyaYan` 以避免更新冲突，但会自动复用原有的偏好设置、EasyScholar 密钥与 `journal-tags-cache.json` 缓存。
+3. 从 [Releases](https://github.com/BoyaYan/journal-tags/releases) 下载 `journal-tags.xpi`，工具 → 插件 → 安装插件。
+4. 重启 Zotero。
 
 ## 使用
 
